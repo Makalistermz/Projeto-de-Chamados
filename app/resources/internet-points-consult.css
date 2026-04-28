@@ -1,0 +1,123 @@
+.internet-lookup-empty {
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    background: linear-gradient(145deg, #0f172a, #1e293b);
+    color: #94a3b8;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.internet-lookup-card {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+    background: #0b1120;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #1e293b;
+    margin: 10px 0;
+}
+
+.internet-lookup-summary {
+    background: rgba(30, 41, 59, 0.5);
+    border-radius: 16px;
+    padding: 20px;
+    border-left: 4px solid #3b82f6;
+}
+
+.internet-lookup-title {
+    color: #f8fafc;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.internet-lookup-item {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+.internet-lookup-label {
+    color: #3b82f6;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.internet-lookup-value {
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.internet-lookup-panel {
+    margin-bottom: 35px !important;
+}
+
+.internet-lookup-panel:first-of-type {
+    margin-top: 25px !important;
+}
+
+.table {
+    background: transparent !important;
+    color: #f8fafc;
+}
+
+.table thead th {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border: none !important;
+    color: #94a3b8 !important;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.table tbody tr {
+    background: rgba(30, 41, 59, 0.3) !important;
+    transition: 0.3s;
+}
+
+.table tbody tr:hover {
+    background: rgba(59, 130, 246, 0.1) !important;
+}
+
+.table td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    vertical-align: middle !important;
+}
+
+.panel-heading {
+    border-bottom: 1px solid rgba(255, 2555, 255, 0.1) !important;
+    padding: 15px 20px !important;
+    background-color: rgba(30, 41, 59, 0.5) !important;
+}
+
+.form_consulta_pontos_internet {
+    padding: 20px 0;
+}
+
+.grade-dados-container, .table-responsive {
+    margin-top: 25px;
+}
+
+.internet-lookup-map {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #3b82f6;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    min-height: 100%;
+}
+
+.internet-lookup-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    min-height: calc(100% + 1px);
+    filter: invert(90%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}

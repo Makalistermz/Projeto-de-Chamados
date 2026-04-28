@@ -1,0 +1,142 @@
+<menu>
+    <menuitem label='_t{Administration}'>
+        <icon>fas:sliders fa-fw</icon>
+        <menu>
+              <menuitem label='Dashboard'>
+                  <icon>fas:tachometer-alt fa-fw</icon>
+                  <action>SystemAdministrationDashboard</action>
+              </menuitem>
+              <menuitem label='_t{Programs}'>
+                  <icon>far:file-code fa-fw</icon>
+                  <action>SystemProgramList</action>
+              </menuitem>
+              <menuitem label='_t{Groups}'>
+                  <icon>fas:users fa-fw</icon>
+                  <action>SystemGroupList</action>
+              </menuitem>
+              <menuitem label='_t{Units}'>
+                  <icon>fas:university fa-fw</icon>
+                  <action>SystemUnitList</action>
+              </menuitem>
+              <menuitem label='_t{Roles}'>
+                  <icon>fas:user-tag fa-fw</icon>
+                  <action>SystemRoleList</action>
+              </menuitem>
+              <menuitem label='_t{Users}'>
+                  <icon>fas:user fa-fw</icon>
+                  <action>SystemUserList</action>
+              </menuitem>
+              <menuitem label='_t{Page management}'>
+                    <icon>fab:wikipedia-w fa-fw</icon>
+                    <action>SystemWikiList</action>
+              </menuitem>
+              <menuitem label='_t{Schedules}'>
+                  <icon>fas:clock fa-fw</icon>
+                  <action>SystemScheduleList#method=onReload</action>
+              </menuitem>
+              <menuitem label='_t{Preferences}'>
+                  <icon>fas:cog fa-fw</icon>
+                  <action>SystemPreferenceForm#method=onEdit</action>
+              </menuitem>
+        </menu>
+    </menuitem>
+    
+    <menuitem label='Logs'>
+        <icon>fas:desktop fa-fw</icon>
+        <menu>
+              <menuitem label='Dashboard'>
+                  <icon>fas:tachometer-alt fa-fw</icon>
+                  <action>SystemLogDashboard</action>
+              </menuitem>
+              <menuitem label='_t{Access Log}'>
+                  <icon>fas:key fa-fw</icon>
+                  <action>SystemAccessLogList</action>
+              </menuitem>
+              <menuitem label='_t{Change Log}'>
+                  <icon>fas:film fa-fw</icon>
+                  <action>SystemChangeLogView</action>
+              </menuitem>
+              <menuitem label='_t{SQL Log}'>
+                  <icon>fas:database fa-fw</icon>
+                  <action>SystemSqlLogList</action>
+              </menuitem>
+              <menuitem label='_t{Request Log}'>
+                  <icon>fas:globe fa-fw</icon>
+                  <action>SystemRequestLogList</action>
+              </menuitem>
+              <menuitem label='_t{Schedules}'>
+                  <icon>fas:clock fa-fw</icon>
+                  <action>SystemScheduleLogList</action>
+              </menuitem>
+              <menuitem label='Session vars'>
+                  <icon>fas:code fa-fw</icon>
+                  <action>SystemSessionVarsView</action>
+              </menuitem>
+        </menu>
+    </menuitem>
+
+    <menuitem label='Chamados'>
+        <icon>fas:exclamation-triangle fa-fw</icon>
+        <menu>
+            <menuitem label='Abrir Ticket'>
+                <icon>fa:plus fa-fw</icon>
+                <action>TicketCreateView</action>
+            </menuitem>
+            <menuitem label='Acompanhar Ticket'>
+                <icon>fas:pen-square fa-fw</icon>
+                <action>TicketFollowUpView</action>
+            </menuitem>
+            <menuitem label='Meus Tickets'>
+                <icon>fa:list fa-fw</icon>
+                <action>TicketListView</action>
+            </menuitem>
+            <menuitem label='Etiqueta'>
+                <icon>fas:user-tag fa-fw</icon>
+                <action>TicketLabelView</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+
+    <menuitem label='Estoque'>
+        <icon>fas: fas fa-box</icon> 
+        <menu>
+            <menuitem label='Gerenciar estoque'>
+                <icon>fas:sliders fa-fw</icon>
+                <action>StockManager</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+
+    <menuitem label='Rede'>
+        <icon>fas: fas fa-wifi</icon> 
+        <menu>
+            <menuitem label='Pontos de internet'>
+                <icon>fas: fa-map-pin</icon>
+                <action>InternetPoints</action>
+            </menuitem>
+            <menuitem label='Localizar ponto de internet'>
+                <icon>fas:globe fa-fw</icon>
+                <action>InternetPointsConsult</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+
+    <menuitem label='Calendário de Manutenções e Vencimentos'>
+        <icon>fas: fas fa-calendar-alt</icon> 
+        <menu>
+            <menuitem label='Calendário'>
+                <icon>fas: fa-calendar</icon>
+                <action>calendar</action>
+            </menuitem>
+            <menuitem label='adicionar manutenção/vencimento'>
+                <icon>fa:plus fa-fw</icon>
+                <action>InternetPointsConsult</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+    
+    <menuitem label='Logout'>
+        <action>LoginForm#method=onLogout#static=1</action>
+        <icon>fas:sign-out-alt fa-fw</icon>
+    </menuitem>
+</menu>
