@@ -1,5 +1,4 @@
 <?php
-
 use Adianti\Control\TPage;
 use Adianti\Widget\Base\TElement;
 use Adianti\Widget\Container\TPanelGroup;
@@ -11,9 +10,6 @@ class calendar extends TPage
     public function __construct()
     {
         parent::__construct();
-
-        $estilos = new TElement('style');
-        $estilos->add()
 
         $container = new TVBox;
         $container->style = 'width: 100%';
