@@ -130,7 +130,7 @@
             </menuitem>
             <menuitem label='adicionar manutenção/vencimento'>
                 <icon>fa:plus fa-fw</icon>
-                <action>InternetPointsConsult</action>
+                <action>MaintenanceAndExpiration</action>
             </menuitem>
         </menu>
     </menuitem>

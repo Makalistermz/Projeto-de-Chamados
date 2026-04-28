@@ -54,6 +54,7 @@ return [
           'InternetPointsConsult',
           'ResourceTypes',
           'calendar',
+          'MaintenanceAndExpiration',
         ],
         'user_register' => '1',
         'reset_password' => '1',
