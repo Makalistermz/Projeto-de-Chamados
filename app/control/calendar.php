@@ -11,30 +11,25 @@ class calendar extends TPage
     {
         parent::__construct();
 
-        $container = new TVBox;
-        $container->style = 'width: 100%';
-        $container->class = 'system-calendar';
+        parent::include_css('app/resources/calendar_style.css');
 
-        $panel = new TPanelGroup('Calendário');
+        $container = new TVBox;
+        $container->style = 'width: 100%; padding: 20px;';
+
+        $panel = new TPanelGroup('AGENDA DE MANUTENÇÕES');
         $panel->class = 'system-calendar-panel';
 
-        $intro = new TElement('div');
-        $intro->class = 'system-calendar-intro';
-        $intro->add('Visão mensal de manutenções e vencimentos.');
-        $panel->add($intro);
-
-        $calendar = new TFullCalendar(date('Y-m-d'), 'month');
-        $calendar->setHeight(760);
-        $calendar->setOption('locale', 'pt-br');
+        $calendario = new TFullCalendar(date('Y-m-d'), 'month');
+        $calendario->setHeight(760);
+        $calendario->setOption('locale', 'pt-br');
 
         $hoje = date('Y-m-d');
-        $calendar->addEvent(1, 'Revisão preventiva', date('Y-m-d', strtotime('+2 day')), date('Y-m-d', strtotime('+2 day')), null, '#1d70b8');
-        $calendar->addEvent(2, 'Vencimento de contrato', date('Y-m-d', strtotime('+5 day')), date('Y-m-d', strtotime('+5 day')), null, '#c0392b');
-        $calendar->addEvent(3, 'Manutenção agendada', date('Y-m-d', strtotime('+9 day')), date('Y-m-d', strtotime('+9 day')), null, '#16a085');
-        $calendar->addEvent(4, 'Atividade de hoje', $hoje, $hoje, null, '#f39c12');
+        $calendario->addEvent(1, '🔧 Revisão Preventiva', date('Y-m-d', strtotime('+2 day')), date('Y-m-d', strtotime('+2 day')), null, '#1d70b8');
+        $calendario->addEvent(2, '📄 Vencimento de Contrato', date('Y-m-d', strtotime('+5 day')), date('Y-m-d', strtotime('+5 day')), null, '#c0392b');
+        $calendario->addEvent(3, '⚙️ Manutenção Agendada', date('Y-m-d', strtotime('+9 day')), date('Y-m-d', strtotime('+9 day')), null, '#16a085');
+        $calendario->addEvent(4, '📍 Atividade de Hoje', $hoje, $hoje, null, '#f39c12');
 
-        $panel->add($calendar);
-
+        $panel->add($calendario);
         $container->add($panel);
         parent::add($container);
     }
