@@ -195,7 +195,7 @@ class MaintenanceAndExpiration extends TPage
                 if (empty($value)) return '—';
                 return date('d/m/Y', strtotime($value));
             });
-
+ 
             $datagrid->addColumn($col_id);
             $datagrid->addColumn($col_tipo);
             $datagrid->addColumn($col_obs);
