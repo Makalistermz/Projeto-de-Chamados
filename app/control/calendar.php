@@ -71,7 +71,7 @@ class calendar extends TPage
                     );
                 }
             }
-    
+     
             TTransaction::close();
     
         } catch (Exception $e) {
