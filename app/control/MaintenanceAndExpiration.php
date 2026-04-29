@@ -15,6 +15,18 @@ use Adianti\Widget\Window\TWindow;
 
 class MaintenanceAndExpiration extends TPage
 {
+
+    private const ITENS_PREDEFINIDOS = [
+        'Manutenção Preventiva',
+        'Manutenção Corretiva',
+        'Vencimento de Contrato',
+        'Vencimento de Licença',
+        'Manutenção Agendada',
+        'Atividade Geral',
+        'Inspeção',
+        'Outro'
+    ];
+
     private $form;
     private $fieldlist;
     
@@ -30,7 +42,7 @@ class MaintenanceAndExpiration extends TPage
         
         $adicionar = new TCombo('adicionar[]');
         $adicionar->enableSearch();
-        $adicionar->addItems(['1'=>'<b>Manutenção Preventiva</b>','2'=>'<b>Manutenção Corretiva</b>','3'=>'<b>Vencimento de contrato</b>','4'=>'<b>Vencimento de licença</b>','5'=>'<b>Manuteção Agendada</b>', '6'=>'<b>Atividade Geral</b>', '7'=>'<b>Inspenção</b>', '8'=>'<b>Outro</b>']);
+        $adicionar->addItems(array_combine(self::ITENS_PREDEFINIDOS, self::ITENS_PREDEFINIDOS));
         $adicionar->setSize('100%');
         
         $observacoes = new TEntry('observacoes[]');
